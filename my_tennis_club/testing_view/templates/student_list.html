@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %} STUDENT PROFILE {%endblock%}
+
+{%block content%}
+    <h2>Student List:</h2>
+    <ul>
+        {%for student in students %}
+            <li>
+                {{ student.name|upper }} - {{student.age}} years old
+            </li>
+
+        {% empty %}
+            <li>NO STUDENT FOUND.</li>
+
+        {%endfor%}
+    </ul>
+{%endblock%}
